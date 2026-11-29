@@ -3,6 +3,7 @@ import Quickshell
 import Quickshell.Services.Mpris
 import qs.Ui
 import qs.Commons
+import qs.Commons as Commons
 
 BarWidget {
   id: root
@@ -276,8 +277,8 @@ BarWidget {
           height: Style.space(16)
           radius: Style.space(3)
           anchors.verticalCenter: parent.verticalCenter
-          color: Style.normalFillFor(root.bar.barForeground, Color.accent)
-          borderSpec: Border.controlSpec("normal", root.bar.barForeground, Color.accent)
+          color: Style.normalFillFor(root.bar.barForeground, Commons.Color.accent)
+          borderSpec: Border.controlSpec("normal", root.bar.barForeground, Commons.Color.accent)
 
           Image {
             anchors.fill: parent
@@ -397,8 +398,8 @@ BarWidget {
           width: Style.space(64)
           height: Style.space(64)
           radius: Style.spacing.labelGap
-          color: Style.normalFillFor(root.bar.foreground, Color.accent)
-          borderSpec: Border.controlSpec("normal", root.bar.foreground, Color.accent)
+          color: Style.normalFillFor(root.bar.foreground, Commons.Color.accent)
+          borderSpec: Border.controlSpec("normal", root.bar.foreground, Commons.Color.accent)
 
           Image {
             anchors.fill: parent
@@ -660,7 +661,7 @@ BarWidget {
               width: parent.width
               height: resultInner.implicitHeight + Style.space(8)
               radius: Style.spacing.labelGap
-              color: resultHover.hovered ? Style.hoverFillFor(root.bar.foreground, Color.accent) : "transparent"
+              color: resultHover.hovered ? Style.hoverFillFor(root.bar.foreground, Commons.Color.accent) : "transparent"
               borderSpec: Border.none()
 
               Row {
@@ -677,7 +678,7 @@ BarWidget {
                   height: Style.space(28)
                   radius: Style.space(4)
                   anchors.verticalCenter: parent.verticalCenter
-                  color: Style.normalFillFor(root.bar.foreground, Color.accent)
+                  color: Style.normalFillFor(root.bar.foreground, Commons.Color.accent)
                   borderSpec: Border.none()
 
                   Image {
